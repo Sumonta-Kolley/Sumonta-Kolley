@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sumonta%20Kolley&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Data%20%26%20GenAI%20Enthusiast&descAlignY=58&descSize=18" alt="header" />
+<img align="center" alt="coding" width="300" src="https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmY2bGJnOW9lZmVrOThqMWE3ZmdkdmdiaGN3ZHUzbjQzNHE3bzUzdiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.webp">
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Sumonta+Kolley;Python+%7C+Machine+Learning+%7C+Generative+AI;Building+with+LangChain+%26+LLM+apps;Full-Stack+Developer+%7C+Secure+Web+Systems" alt="Typing SVG" />
