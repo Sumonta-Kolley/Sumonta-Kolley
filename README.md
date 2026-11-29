@@ -103,14 +103,9 @@ I'm a committed developer and final-year B.Tech (CSE) student at **MAKAUT**, bas
 # 📊 GitHub Stats
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=Sumonta-Kolley&theme=radical&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Sumonta-Kolley&theme=radical&hide_border=false&layout=compact" alt="Top languages" />
-
+<img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D contribution graph and GitHub stats" width="100%" />
 <br/>
-
-<img src="https://streak-stats.demolab.com/?user=Sumonta-Kolley&theme=radical&hide_border=false" alt="GitHub streak" />
-
+<img src="https://streak-stats.demolab.com/?user=Sumonta-Kolley&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub streak" />
 </div>
 
 ## 🏆 GitHub Trophies
