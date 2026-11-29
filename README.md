@@ -103,9 +103,20 @@ I'm a committed developer and final-year B.Tech (CSE) student at **MAKAUT**, bas
 # 📊 GitHub Stats
 
 <div align="center">
-<img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D contribution graph and GitHub stats" width="100%" />
-<br/>
-<img src="https://streak-stats.demolab.com/?user=Sumonta-Kolley&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub streak" />
+  <a href="https://github.com/Sumonta-Kolley">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Sumonta-Kolley&theme=radical&hide_border=true&card_width=495&include_all_commits=true&count_private=true&show_icons=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=Sumonta-Kolley&include_all_commits=true&count_private=true&show_icons=true&card_width=495" />
+      <img width="400px" src="https://github-readme-stats.shion.dev/api?username=Sumonta-Kolley&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&card_width=495" alt="GitHub Stats" />
+    </picture>
+  </a>
+  <a href="https://github.com/Sumonta-Kolley">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Sumonta-Kolley&theme=radical&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Sumonta-Kolley" />
+      <img width="400px" src="https://streak-stats.demolab.com/?user=Sumonta-Kolley&theme=radical&hide_border=true" alt="Streak Stats" />
+    </picture>
+  </a>
 </div>
 
 ## 🏆 GitHub Trophies
