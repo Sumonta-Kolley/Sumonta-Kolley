@@ -130,6 +130,24 @@ I'm a committed developer and final-year B.Tech (CSE) student at **MAKAUT**, bas
   </a>
 </div>
 
+<div align="center">
+  <a href="https://github.com/Sumonta-Kolley">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Sumonta-Kolley&layout=compact&theme=radical&hide_border=true&langs_count=14&size_weight=0.5&count_weight=0.5" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Sumonta-Kolley&layout=compact&langs_count=14&size_weight=0.5&count_weight=0.5" />
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Sumonta-Kolley&layout=compact&theme=radical&hide_border=true&langs_count=14&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Sumonta-Kolley">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/wakatime?username=Sumonta-Kolley&layout=compact&theme=radical&hide_border=true&langs_count=14&hide=other" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/wakatime?username=Sumonta-Kolley&layout=compact&langs_count=14&hide=other" />
+      <img src="https://github-readme-stats.shion.dev/api/wakatime?username=Sumonta-Kolley&layout=compact&theme=radical&hide_border=true&langs_count=14&hide=other" alt="Wakatime Stats" />
+    </picture>
+  </a>
+</div>
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
