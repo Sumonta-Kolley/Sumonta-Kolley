@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 306" width="850" height="306" role="img" aria-label="Skill Proficiency: AWS &amp; Cloud 80%, DevOps &amp; IaC 85%, Python 80%, Data Analysis 75%, AI / ML 70%, OpenCV 70%, Prompt Engineering 85%">
+  <defs>
+    <linearGradient id="divider-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A11CB" stop-opacity="0" />
+      <stop offset="25%" stop-color="#6A11CB" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#2575FC" stop-opacity="1" />
+      <stop offset="75%" stop-color="#00C6FF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#00C6FF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .label {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      fill: #8B949E;
+    }
+    .track {
+      fill: #8B949E;
+      fill-opacity: 0.2;
+    }
+    .pct {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+    .pct-aws { fill: #6A11CB; }
+    .pct-devops { fill: #2575FC; }
+    .pct-python { fill: #3776AB; }
+    .pct-data { fill: #38BDAE; }
+    .pct-aiml { fill: #00C6FF; }
+    .pct-opencv { fill: #5C3EE8; }
+    .pct-prompt { fill: #D97757; }
+    @media (prefers-color-scheme: dark) {
+      .pct-aws { fill: #9D6BFF; }
+      .pct-opencv { fill: #8D7AFF; }
+    }
+  </style>
+
+  <!-- AWS & Cloud: 80% -->
+  <text x="80" y="34" class="label">AWS &amp; Cloud</text>
+  <rect x="280" y="18" width="400" height="22" rx="11" class="track" />
+  <rect x="280" y="18" width="320" height="22" rx="11" fill="#6A11CB" />
+  <text x="695" y="34" class="pct pct-aws">80%</text>
+
+  <!-- DevOps & IaC: 85% -->
+  <text x="80" y="72" class="label">DevOps &amp; IaC</text>
+  <rect x="280" y="56" width="400" height="22" rx="11" class="track" />
+  <rect x="280" y="56" width="340" height="22" rx="11" fill="#2575FC" />
+  <text x="695" y="72" class="pct pct-devops">85%</text>
+
+  <!-- Python: 80% -->
+  <text x="80" y="110" class="label">Python</text>
+  <rect x="280" y="94" width="400" height="22" rx="11" class="track" />
+  <rect x="280" y="94" width="320" height="22" rx="11" fill="#3776AB" />
+  <text x="695" y="110" class="pct pct-python">80%</text>
+
+  <!-- Data Analysis: 75% -->
+  <text x="80" y="148" class="label">Data Analysis</text>
+  <rect x="280" y="132" width="400" height="22" rx="11" class="track" />
+  <rect x="280" y="132" width="300" height="22" rx="11" fill="#38BDAE" />
+  <text x="695" y="148" class="pct pct-data">75%</text>
+
+  <!-- AI / ML: 70% -->
+  <text x="80" y="186" class="label">AI / ML</text>
+  <rect x="280" y="170" width="400" height="22" rx="11" class="track" />
+  <rect x="280" y="170" width="280" height="22" rx="11" fill="#00C6FF" />
+  <text x="695" y="186" class="pct pct-aiml">70%</text>
+
+  <!-- OpenCV: 70% -->
+  <text x="80" y="224" class="label">OpenCV</text>
+  <rect x="280" y="208" width="400" height="22" rx="11" class="track" />
+  <rect x="280" y="208" width="280" height="22" rx="11" fill="#5C3EE8" />
+  <text x="695" y="224" class="pct pct-opencv">70%</text>
+
+  <!-- Prompt Engineering: 85% -->
+  <text x="80" y="262" class="label">Prompt Engineering</text>
+  <rect x="280" y="246" width="400" height="22" rx="11" class="track" />
+  <rect x="280" y="246" width="340" height="22" rx="11" fill="#D97757" />
+  <text x="695" y="262" class="pct pct-prompt">85%</text>
+
+  <!-- Bottom gradient divider -->
+  <rect x="0" y="298" width="850" height="2" rx="1" fill="url(#divider-gradient)" />
+</svg>

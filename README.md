@@ -104,6 +104,12 @@ I'm a committed developer and final-year B.Tech (CSE) student at **MAKAUT**, bas
 
 ---
 
+# 📊 Skill Proficiency
+
+<div align="center">
+  <img src="./assets/skill-proficiency.svg" width="100%" alt="Skill Proficiency" />
+</div>
+
 # 📊 GitHub Stats
 
 <div align="center">
